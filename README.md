@@ -14,11 +14,9 @@
 <a href="mailto:ashwinbalaji.p@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://github.com/the-seshasai">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://leetcode.com/u/user0654PG/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
-
-<img src="https://komarev.com/ghpvc/?username=the-seshasai&label=Profile%20Views&color=00c6ff&style=for-the-badge" alt="profile views"/>
 
 </div>
 
@@ -63,6 +61,8 @@
 <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=the-seshasai&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=the-seshasai&theme=tokyo-night&hide_border=true" width="100%"/>
+
+<img src="https://leetcard.jacoblin.cool/user0654PG?theme=dark&font=Fira%20Code&ext=heatmap" width="100%"/>
 
 </div>
 
