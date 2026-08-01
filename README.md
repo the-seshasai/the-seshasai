@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Hi%20There!%20I'm%20Seshasai&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Building%20with%20LLMs%2C%20APIs%20%26%20Backend%20Systems&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Hi%20There!%20I'm%20Seshasai&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Building%20with%20LLMs%2C%20APIs%20and%20Backend%20Systems&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00C6FF&center=true&vCenter=true&width=650&lines=Software+Engineer+%40+the-seshasai;LLM+%2F+RAG+%2F+Agentic+Systems+Builder;FastAPI+%2B+Python+Backend+Engineering;Always+Shipping+Something+New" alt="Typing SVG" />
@@ -57,10 +57,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=the-seshasai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=the-seshasai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=the-seshasai&theme=tokyonight&hide_border=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-seshasai&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=the-seshasai&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=the-seshasai&theme=tokyo-night&hide_border=true" width="100%"/>
 
@@ -73,22 +73,22 @@
 <div align="center">
 
 <a href="https://github.com/the-seshasai/RAG-LangChain">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=the-seshasai&repo=RAG-LangChain&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=the-seshasai&repo=RAG-LangChain&theme=tokyonight&hide_border=true" />
 </a>
 <a href="https://github.com/the-seshasai/MCP_SERVER">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=the-seshasai&repo=MCP_SERVER&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=the-seshasai&repo=MCP_SERVER&theme=tokyonight&hide_border=true" />
 </a>
 <a href="https://github.com/the-seshasai/-Guardrail-Red-Team">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=the-seshasai&repo=-Guardrail-Red-Team&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=the-seshasai&repo=-Guardrail-Red-Team&theme=tokyonight&hide_border=true" />
 </a>
 <a href="https://github.com/the-seshasai/LLM-struc-output">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=the-seshasai&repo=LLM-struc-output&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=the-seshasai&repo=LLM-struc-output&theme=tokyonight&hide_border=true" />
 </a>
 <a href="https://github.com/the-seshasai/Vehicle_Fleet_Mgmt">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=the-seshasai&repo=Vehicle_Fleet_Mgmt&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=the-seshasai&repo=Vehicle_Fleet_Mgmt&theme=tokyonight&hide_border=true" />
 </a>
 <a href="https://github.com/the-seshasai/fastapi-metrics">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=the-seshasai&repo=fastapi-metrics&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=the-seshasai&repo=fastapi-metrics&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
