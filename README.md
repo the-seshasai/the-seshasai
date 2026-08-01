@@ -14,7 +14,7 @@
 <a href="mailto:ashwinbalaji.p@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://leetcode.com/u/user0654PG/">
+<a href="https://leetcode.com/u/SeshasaiBalaji/">
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 
@@ -62,7 +62,7 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=the-seshasai&theme=tokyo-night&hide_border=true" width="100%"/>
 
-<img src="https://leetcard.jacoblin.cool/user0654PG?theme=dark&font=Fira%20Code&ext=heatmap" width="100%"/>
+<img src="https://leetcard.jacoblin.cool/SeshasaiBalaji?theme=dark&font=Fira%20Code&ext=heatmap" width="100%"/>
 
 </div>
 
