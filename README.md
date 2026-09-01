@@ -56,11 +56,11 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=the-seshasai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=the-seshasai&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://streak-stats.demolab.com/?user=the-seshasai&theme=tokyonight&hide_border=true" />
 
 <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=the-seshasai&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=the-seshasai&theme=tokyo-night&hide_border=true" width="100%"/>
+<img src="https://activity-graph.vercel.app/graph?username=the-seshasai&theme=tokyo-night&hide_border=true" width="100%"/>
 
 <img src="https://leetcard.jacoblin.cool/SeshasaiBalaji?theme=dark&font=Fira%20Code&ext=heatmap" width="100%"/>
 
