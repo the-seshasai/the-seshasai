@@ -19,7 +19,7 @@ Software Engineer building backend systems and LLM-powered apps.
 
 ![GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=the-seshasai&show_icons=true&hide_border=true&count_private=true)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=the-seshasai&hide_border=true)
+![Activity graph](https://activity-graph.vercel.app/graph?username=the-seshasai&hide_border=true)
 
 ## 📫 Contact
 
