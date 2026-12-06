@@ -28,6 +28,8 @@ Python · Java · JavaScript · TypeScript · FastAPI · Flask · Node.js · Rea
 
 ![GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=the-seshasai&show_icons=true&hide_border=true&count_private=true)
 
+![Activity overview](assets/activity-overview.svg)
+
 ![Activity graph](https://activity-graph.vercel.app/graph?username=the-seshasai&hide_border=true)
 
 ## 📫 Contact

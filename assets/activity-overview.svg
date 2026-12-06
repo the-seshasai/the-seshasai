@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 0 700 300" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<rect x="0.5" y="0.5" width="699" height="299" rx="6" fill="none" stroke="#8b949e" stroke-opacity="0.4"/>
+<text x="24" y="38" font-size="16" font-weight="600" fill="#8b949e">Activity overview</text>
+<text x="24" y="80" fill="#8b949e">Commits</text><text x="200" y="80" fill="#8b949e" text-anchor="end">100</text>
+<text x="24" y="104" fill="#8b949e">Pull requests</text><text x="200" y="104" fill="#8b949e" text-anchor="end">11</text>
+<text x="24" y="128" fill="#8b949e">Issues</text><text x="200" y="128" fill="#8b949e" text-anchor="end">1</text>
+<text x="24" y="152" fill="#8b949e">Code reviews</text><text x="200" y="152" fill="#8b949e" text-anchor="end">0</text>
+<line x1="260" y1="20" x2="260" y2="280" stroke="#8b949e" stroke-opacity="0.4"/>
+<line x1="470" y1="45" x2="470" y2="255" stroke="#2ea043" stroke-width="1.5"/>
+<line x1="365" y1="150" x2="575" y2="150" stroke="#2ea043" stroke-width="1.5"/>
+<polygon points="470.0,146.2 473.8,150.0 470.0,160.4 375.0,150.0" fill="#2ea043" fill-opacity="0.35" stroke="#2ea043" stroke-width="1.5"/>
+<circle cx="470.0" cy="146.2" r="3.5" fill="#2ea043"/><circle cx="473.8" cy="150.0" r="3.5" fill="#2ea043"/><circle cx="470.0" cy="160.4" r="3.5" fill="#2ea043"/><circle cx="375.0" cy="150.0" r="3.5" fill="#2ea043"/>
+<text x="470" y="37" text-anchor="middle" fill="#8b949e">Code review</text>
+<text x="470" y="275" text-anchor="middle" fill="#8b949e">10%</text><text x="470" y="291" text-anchor="middle" fill="#8b949e">Pull requests</text>
+<text x="359" y="144" text-anchor="end" fill="#8b949e">89%</text><text x="359" y="162" text-anchor="end" fill="#8b949e">Commits</text>
+<text x="581" y="144" fill="#8b949e">1%</text><text x="581" y="162" fill="#8b949e">Issues</text>
+</svg>
