@@ -1,39 +1,28 @@
 # 👋 Hi, I'm Seshasai
 
-Software Engineer building distributed, reliable and scalable systems: backend microservices, cloud infrastructure, data pipelines and ML.
+Software Engineer who loves working on distributed, reliable and scalable systems.
 
-🌐 [Portfolio](https://the-seshasai.dev/) · 📍 United States · 🟢 Open to opportunities
+🌐 [Portfolio](https://the-seshasai.dev/)
 
 ## 🔭 Currently
 
-- 🤖 RAG pipelines and agents with LangChain and LangGraph
+- 🤖 RAG pipelines and agents with LangChain
 - 🔌 MCP servers
 - 🛡️ LLM guardrails
 
-## 💼 Experience
+## 💻 Built with
 
-- **Nokia Solutions and Networks** · Software Engineering Intern · 2025 – 2026
-  Keycloak, Kong Gateway and Kubernetes for a multi-tenant microservices platform, plus Fluentd log pipelines to OpenSearch
-- **Tanmet Technologies** · Full Stack Developer Intern · 2023
-- **Finlatics** · Business Analyst Intern · 2022
-
-## 🛠️ Stack
-
-- **Languages:** Python, Java, JavaScript, SQL
-- **Backend:** FastAPI, Flask, Node.js, Next.js, React
-- **Infra:** Docker, Kubernetes, Fluentd, Git
-- **AI / ML:** LangChain, LangGraph, PyTorch, scikit-learn, OpenCV
+Python · Java · JavaScript · TypeScript · FastAPI · Flask · Node.js · React · Next.js · LangChain · LangGraph · PostgreSQL · Redis · Docker · Kubernetes · Terraform · AWS · Prometheus · Jupyter
 
 ## 🚀 Projects
 
-- [**kaggle-mcp**](https://github.com/the-seshasai/custom_kaggle_mcp): MCP server for Kaggle dataset search and quick EDA from LLM clients
+- [**url_shortner**](https://github.com/the-seshasai/url_shortner): URL shortener on AWS EKS with FastAPI, PostgreSQL, Redis and Terraform
 - [**RAG-LangChain**](https://github.com/the-seshasai/RAG-LangChain): fully local hybrid-retrieval RAG pipeline with reranking
-
-## 🏆 Highlights
-
-- 🥇 IBM Quantum Computing Hackathon winner
-- 📄 IEEE paper on RAG-based chatbots (ICSES-2024)
-- ☁️ AWS Certified Solutions Architect – Associate
+- [**Multi-Agent-Research-Assistant**](https://github.com/the-seshasai/Multi-Agent-Research-Assistant): 4-agent LangGraph pipeline (planner, researcher, critic, writer)
+- [**vajah**](https://github.com/the-seshasai/vajah): Tamil, Tanglish and English voice agent for WHO verbal autopsy and death-benefit eligibility
+- [**Placement_Portal**](https://github.com/the-seshasai/Placement_Portal): role-based campus recruitment app with Flask, Vue, Redis and Celery
+- [**toefl-mock-practice-test**](https://github.com/the-seshasai/toefl-mock-practice-test): TOEFL iBT 2026 mock test platform with generated questions and local scoring
+- [**kaggle-mcp**](https://github.com/the-seshasai/custom_kaggle_mcp): MCP server for Kaggle dataset search and quick EDA from LLM clients
 
 ## 📈 Contributions
 
