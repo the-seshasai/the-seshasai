@@ -19,7 +19,7 @@ Python · Java · JavaScript · TypeScript · FastAPI · Flask · Node.js · Rea
 - [**url_shortner**](https://github.com/the-seshasai/url_shortner): URL shortener on AWS EKS with FastAPI, PostgreSQL, Redis and Terraform
 - [**RAG-LangChain**](https://github.com/the-seshasai/RAG-LangChain): fully local hybrid-retrieval RAG pipeline with reranking
 - [**Multi-Agent-Research-Assistant**](https://github.com/the-seshasai/Multi-Agent-Research-Assistant): 4-agent LangGraph pipeline (planner, researcher, critic, writer)
-- [**vajah**](https://github.com/the-seshasai/vajah): Tamil, Tanglish and English voice agent for WHO verbal autopsy and death-benefit eligibility
+- [**vajah**](https://github.com/the-seshasai/vajah): Tamil and English voice agent for WHO verbal autopsy and death-benefit eligibility
 - [**Placement_Portal**](https://github.com/the-seshasai/Placement_Portal): role-based campus recruitment app with Flask, Vue, Redis and Celery
 - [**toefl-mock-practice-test**](https://github.com/the-seshasai/toefl-mock-practice-test): TOEFL iBT 2026 mock test platform with generated questions and local scoring
 - [**kaggle-mcp**](https://github.com/the-seshasai/custom_kaggle_mcp): MCP server for Kaggle dataset search and quick EDA from LLM clients
