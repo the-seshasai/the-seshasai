@@ -1,19 +1,39 @@
 # 👋 Hi, I'm Seshasai
 
-Software Engineer building backend systems and LLM-powered apps.
+Software Engineer building distributed, reliable and scalable systems: backend microservices, cloud infrastructure, data pipelines and ML.
 
-## 🔭 Currently working on
+🌐 [Portfolio](https://the-seshasai.dev/) · 📍 United States · 🟢 Open to opportunities
 
-- 🤖 RAG pipelines with LangChain
+## 🔭 Currently
+
+- 🤖 RAG pipelines and agents with LangChain and LangGraph
 - 🔌 MCP servers
 - 🛡️ LLM guardrails
 
+## 💼 Experience
+
+- **Nokia Solutions and Networks** · Software Engineering Intern · 2025 – 2026
+  Keycloak, Kong Gateway and Kubernetes for a multi-tenant microservices platform, plus Fluentd log pipelines to OpenSearch
+- **Tanmet Technologies** · Full Stack Developer Intern · 2023
+- **Finlatics** · Business Analyst Intern · 2022
+
 ## 🛠️ Stack
 
-- **Languages:** Python, Java, JavaScript, TypeScript
-- **Backend:** FastAPI
-- **AI:** LangChain, RAG
-- **Tools:** Docker, Git, Prometheus
+- **Languages:** Python, Java, JavaScript, SQL
+- **Backend:** FastAPI, Flask, Node.js, Next.js, React
+- **Infra:** Docker, Kubernetes, Fluentd, Git
+- **AI / ML:** LangChain, LangGraph, PyTorch, scikit-learn, OpenCV
+
+## 🚀 Projects
+
+- [**kaggle-mcp**](https://github.com/the-seshasai/custom_kaggle_mcp): MCP server for Kaggle dataset search and quick EDA from LLM clients
+- [**RAG-LangChain**](https://github.com/the-seshasai/RAG-LangChain): fully local hybrid-retrieval RAG pipeline with reranking
+
+## 🏆 Highlights
+
+- 🥇 IBM Quantum Computing Hackathon winner
+- 📄 IEEE paper on RAG-based chatbots (ICSES-2024)
+- ☁️ AWS Certified Solutions Architect – Associate
 
 ## 📈 Contributions
 
@@ -23,7 +43,4 @@ Software Engineer building backend systems and LLM-powered apps.
 
 ## 📫 Contact
 
-- [Portfolio](https://the-seshasai.dev/)
-- [LinkedIn](https://www.linkedin.com/in/seshasai-balaji-7507ab220/)
-- [Email](mailto:ashwinbalaji.p@gmail.com)
-- [LeetCode](https://leetcode.com/u/SeshasaiBalaji/)
+[Email](mailto:seshasaibalaji.p@gmail.com) · [LinkedIn](https://www.linkedin.com/in/seshasai-balaji/) · [LeetCode](https://leetcode.com/u/SeshasaiBalaji/)
